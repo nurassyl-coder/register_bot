@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление покупки</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <div class="container">
+        <div class="checkout-box">
+            <h1>Оформление покупки</h1>
+            
+            <form id="checkoutForm">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Имя" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="Телефон" required>
+                </div>
+
+                <button id="checkoutBtn" class="checkout-btn">Оформить</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>
